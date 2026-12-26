@@ -1,0 +1,41 @@
+{
+ "data_version": "0.1",
+ "cutoff_date": "2026-12-24",
+ "sources": [
+  {
+   "name": "Dynamic World V1",
+   "id_or_url": "GOOGLE/DYNAMICWORLD/V1",
+   "accessed": "2026-12-24",
+   "license": "CC-BY-4.0",
+   "attribution": "This dataset is produced for the Dynamic World Project by Google in partnership with National Geographic Society and the World Resources Institute."
+  },
+  {
+   "name": "Copernicus Sentinel-2",
+   "id_or_url": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+   "accessed": "2026-12-24",
+   "license": "Sentinel Data Legal Notice",
+   "attribution": "Contains modified Copernicus Sentinel data [2015-present]."
+  },
+  {
+   "name": "CHIRPS Daily",
+   "id_or_url": "UCSB-CHG/CHIRPS/DAILY",
+   "accessed": "2026-12-24",
+   "license": "Public domain",
+   "attribution": "Climate Hazards Center Infrared Precipitation with Stations (CHIRPS), UCSB/CHG. Funk et al. (2015), doi:10.1038/sdata.2015.66"
+  },
+  {
+   "name": "INEGI. Marco Geoestadístico, diciembre de 2025",
+   "id_or_url": "https://gaia.inegi.org.mx/wscatgeo/v2/geo/mgem/01",
+   "accessed": "2026-12-24",
+   "license": "Términos de Libre Uso de la Información del INEGI",
+   "attribution": "Fuente: INEGI. Marco Geoestadístico, diciembre de 2025"
+  },
+  {
+   "name": "OpenStreetMap",
+   "id_or_url": "https://www.openstreetmap.org/copyright",
+   "accessed": "2026-12-24",
+   "license": "ODbL",
+   "attribution": "© OpenStreetMap contributors"
+  }
+ ]
+}

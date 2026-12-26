@@ -1,0 +1,8 @@
+earthengine-api
+geopandas
+pandas
+requests
+python-dotenv
+anthropic
+pytest
+pillow
