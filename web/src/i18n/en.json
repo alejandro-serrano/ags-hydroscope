@@ -1,0 +1,74 @@
+{
+  "app.name": "Hydroscope Aguascalientes",
+  "app.loading": "Loading data…",
+  "app.error": "The data could not be loaded. Reload the page to try again.",
+  "app.pending": "This section is under construction.",
+
+  "nav.label": "Main",
+  "nav.home": "Home",
+  "nav.map": "Map",
+  "nav.compare": "Compare",
+  "nav.about": "How it works",
+
+  "language.label": "Language",
+
+  "search.label": "Search municipality or dam",
+  "search.submit": "Search",
+  "search.clear": "Close and see the whole state",
+  "search.empty": "No municipality or dam has that name.",
+
+  "panel.label": "Information",
+  "panel.open": "Show the panel",
+  "panel.close": "Hide the panel",
+
+  "home.title": "How has water changed in Aguascalientes?",
+  "home.intro": "Explore the water of {municipalities} municipalities and {dams} dams and water bodies from {firstYear} to {lastYear}, alongside rainfall, the city, industry and crops.",
+  "home.explore": "Explore the map",
+
+  "places.title": "Places",
+  "places.municipalities": "Municipalities",
+  "places.dams": "Dams",
+  "place.municipality": "Municipality",
+  "place.dam": "Dam, {municipality}",
+  "place.waterBody": "Water body, {municipality}",
+
+  "tabs.label": "Content",
+  "tabs.charts": "Charts",
+  "tabs.table": "Table",
+  "tabs.summary": "Summary",
+
+  "map.label": "Map",
+  "map.state": "Whole state",
+  "map.zoomIn": "Zoom in",
+  "map.zoomOut": "Zoom out",
+  "map.fit": "Center",
+
+  "layers.label": "Layers",
+  "layers.landuse": "Land use",
+  "layers.water": "Water",
+  "layers.municipalities": "Municipalities",
+  "layers.dams": "Dams",
+  "legend.title": "Land use, {year}",
+
+  "timeline.label": "Timeline",
+  "timeline.water": "Water, March to May · {place}",
+  "timeline.year": "{year}: {water} of water",
+  "timeline.unreliable": "{year}: {water} of water, unreliable figure",
+  "timeline.play": "Play from {firstYear} to {lastYear}",
+  "timeline.pause": "Pause",
+
+  "value.missing": "no data",
+  "warning.fewImages": "Unreliable figure: {year} has few images and the water seems underestimated.",
+  "warning.greenCover": "Unreliable figure: in {year} Dynamic World classifies most of this reservoir as trees and the water seems underestimated.",
+
+  "compare.title": "Compare two years",
+  "about.title": "How it works",
+
+  "attribution.sentinel": "Contains modified Copernicus Sentinel data.",
+  "attribution.landuse": "Dynamic World, by Google with National Geographic Society and World Resources Institute ({license}).",
+  "attribution.rain": "Rainfall: CHIRPS.",
+  "attribution.boundaries": "Boundaries: INEGI.",
+  "attribution.osm.uses": "Base map and industry:",
+  "attribution.osm": "© OpenStreetMap contributors",
+  "attribution.version": "Data {version} as of {date}."
+}

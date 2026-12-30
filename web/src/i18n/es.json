@@ -1,0 +1,74 @@
+{
+  "app.name": "Hydroscope Aguascalientes",
+  "app.loading": "Cargando datos…",
+  "app.error": "No se pudieron cargar los datos. Recarga la página para intentarlo de nuevo.",
+  "app.pending": "Esta sección está en construcción.",
+
+  "nav.label": "Principal",
+  "nav.home": "Inicio",
+  "nav.map": "Mapa",
+  "nav.compare": "Comparar",
+  "nav.about": "Cómo funciona",
+
+  "language.label": "Idioma",
+
+  "search.label": "Buscar municipio o presa",
+  "search.submit": "Buscar",
+  "search.clear": "Cerrar y ver todo el estado",
+  "search.empty": "No hay un municipio ni una presa con ese nombre.",
+
+  "panel.label": "Información",
+  "panel.open": "Mostrar el panel",
+  "panel.close": "Ocultar el panel",
+
+  "home.title": "¿Cómo ha cambiado el agua de Aguascalientes?",
+  "home.intro": "Recorre de {firstYear} a {lastYear} el agua de {municipalities} municipios y de {dams} presas y cuerpos de agua, junto a la lluvia, la ciudad, la industria y los cultivos.",
+  "home.explore": "Explorar el mapa",
+
+  "places.title": "Lugares",
+  "places.municipalities": "Municipios",
+  "places.dams": "Presas",
+  "place.municipality": "Municipio",
+  "place.dam": "Presa, {municipality}",
+  "place.waterBody": "Cuerpo de agua, {municipality}",
+
+  "tabs.label": "Contenido",
+  "tabs.charts": "Gráficas",
+  "tabs.table": "Tabla",
+  "tabs.summary": "Resumen",
+
+  "map.label": "Mapa",
+  "map.state": "Todo el estado",
+  "map.zoomIn": "Acercar",
+  "map.zoomOut": "Alejar",
+  "map.fit": "Centrar",
+
+  "layers.label": "Capas",
+  "layers.landuse": "Uso de suelo",
+  "layers.water": "Agua",
+  "layers.municipalities": "Municipios",
+  "layers.dams": "Presas",
+  "legend.title": "Uso de suelo, {year}",
+
+  "timeline.label": "Línea de tiempo",
+  "timeline.water": "Agua de marzo a mayo · {place}",
+  "timeline.year": "{year}: {water} de agua",
+  "timeline.unreliable": "{year}: {water} de agua, dato poco confiable",
+  "timeline.play": "Reproducir de {firstYear} a {lastYear}",
+  "timeline.pause": "Pausar",
+
+  "value.missing": "sin dato",
+  "warning.fewImages": "Dato poco confiable: en {year} hay pocas imágenes y el agua parece subestimada.",
+  "warning.greenCover": "Dato poco confiable: en {year} Dynamic World clasifica como árboles la mayor parte de este embalse y el agua parece subestimada.",
+
+  "compare.title": "Comparar dos años",
+  "about.title": "Cómo funciona",
+
+  "attribution.sentinel": "Contiene datos Copernicus Sentinel modificados.",
+  "attribution.landuse": "Dynamic World, de Google con National Geographic Society y World Resources Institute ({license}).",
+  "attribution.rain": "Lluvia: CHIRPS.",
+  "attribution.boundaries": "Límites: INEGI.",
+  "attribution.osm.uses": "Mapa base e industria:",
+  "attribution.osm": "© colaboradores de OpenStreetMap",
+  "attribution.version": "Datos {version} al {date}."
+}
