@@ -62,14 +62,15 @@ def test_dams():
 
 
 def test_data_notes():
-    """The notes of the site about doubtful data name dams and years that exist."""
+    """The notes of the site about doubtful data name places and years that exist."""
     notes_file = DATA.parent.parent / "src" / "dataNotes.json"
     notes = json.loads(notes_file.read_text(encoding="utf-8"))
     dam_names = [dam["name"] for dam in properties("dams.geojson")]
+    mun_names = [mun["name"] for mun in properties("municipalities.geojson")]
     for name in notes["unconfirmedDams"]:
         assert name in dam_names
     for note in notes["unreliableWater"]:
-        assert note["place"] is None or note["place"] in dam_names
+        assert note["place"] is None or note["place"] in dam_names + mun_names
         assert note["year"] in YEARS
 
 

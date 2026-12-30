@@ -15,7 +15,7 @@ export default function SidePanel({ open, onToggle, children }) {
         hidden={!open}
         aria-label={t("panel.label")}
         tabIndex={0} // the keyboard can scroll it
-        className="w-102 overflow-y-auto pt-19.5 pb-5 -outline-offset-2 sheet:h-[30dvh] sheet:w-full sheet:pt-0"
+        className="w-102 overflow-y-auto pt-19.5 pb-5 -outline-offset-2 sheet:h-[40dvh] sheet:w-full sheet:pt-0"
       >
         {children}
       </aside>

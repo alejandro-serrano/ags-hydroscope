@@ -3,6 +3,8 @@
   "unreliableWater": [
     { "place": null, "year": 2017, "reason": "fewImages" },
     { "place": "Abelardo L. Rodríguez", "year": 2018, "reason": "greenCover" },
-    { "place": "Abelardo L. Rodríguez", "year": 2026, "reason": "greenCover" }
+    { "place": "Abelardo L. Rodríguez", "year": 2026, "reason": "greenCover" },
+    { "place": "Jesús María", "year": 2018, "reason": "greenCoverInside" },
+    { "place": "Jesús María", "year": 2026, "reason": "greenCoverInside" }
   ]
 }

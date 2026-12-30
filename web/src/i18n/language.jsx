@@ -35,11 +35,23 @@ export function useLanguage() {
   return useContext(LanguageContext);
 }
 
-/** Returns a function that writes hectares in the active language: "1,266.31 ha". */
-export function useHectares() {
+/** Returns a function that writes a number in the active language: "1,266.31". */
+export function useNumber() {
   const t = useT();
   const format = new Intl.NumberFormat(LOCALES[useLanguage()], { maximumFractionDigits: 2 });
-  return (value) => (value === null ? t("value.missing") : `${format.format(value)} ha`);
+  return (value) => (value === null ? t("value.missing") : format.format(value));
+}
+
+/** Returns a function that writes a number with its unit: "1,266.31 ha" or "657.8 mm". */
+export function useAmount() {
+  const formatNumber = useNumber();
+  return (value, unit) => (value === null ? formatNumber(value) : `${formatNumber(value)} ${unit}`);
+}
+
+/** Returns a function that writes a list in the active language: "2018 y 2026". */
+export function useList() {
+  const format = new Intl.ListFormat(LOCALES[useLanguage()]);
+  return (items) => format.format(items.map(String));
 }
 
 /** Returns a function that writes an ISO date (2026-12-24) in the active language. */

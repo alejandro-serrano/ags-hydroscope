@@ -6,4 +6,5 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   base: "./",
   plugins: [react(), tailwindcss()],
+  build: { chunkSizeWarningLimit: 1000 }, // one file, with the map and chart libraries inside
 });

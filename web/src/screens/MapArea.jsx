@@ -25,6 +25,8 @@ export default function MapArea({ data, year, place, isPanelOpen, onPickPlace, o
   }));
   // The search box floats over the map when the panel is closed.
   const filtersPosition = isPanelOpen ? "left-9" : "left-102";
+  // On a phone there is only space for the filters and the legend when the panel is closed.
+  const phoneVisibility = isPanelOpen ? "max-sm:hidden!" : "";
   return (
     <main aria-label={t("map.label")} className="flex min-h-0 min-w-0 flex-1 flex-col">
       <div className="relative flex min-h-0 flex-1 flex-col">
@@ -40,12 +42,12 @@ export default function MapArea({ data, year, place, isPanelOpen, onPickPlace, o
             onPick={onPickPlace}
           />
           {layers.landuse && (
-            <div className="absolute top-3 right-3 sheet:top-auto sheet:right-auto sheet:bottom-3 sheet:left-3 sheet:z-10 sheet:flex sheet:max-h-[calc(100%-5rem)]">
+            <div className={`absolute top-3 right-3 sheet:top-auto sheet:right-auto sheet:bottom-3 sheet:left-3 sheet:z-10 sheet:flex sheet:max-h-[calc(100%-5rem)] ${phoneVisibility}`}>
               <ClassLegend year={year} defaultOpen={isWideScreen} />
             </div>
           )}
         </div>
-        <div className={`absolute top-3.5 right-50 sheet:inset-x-0 sheet:top-14 ${filtersPosition}`}>
+        <div className={`absolute top-3.5 right-50 sheet:inset-x-0 sheet:top-14 ${filtersPosition} ${phoneVisibility}`}>
           <LayerFilters layers={layers} onChange={setLayers} />
         </div>
         <div className="absolute right-17 bottom-3 left-3 sheet:static">

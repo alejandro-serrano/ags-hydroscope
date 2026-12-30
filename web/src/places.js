@@ -1,6 +1,7 @@
 // A place is a municipality or a dam: { type, id, name, municipality, feature, series }.
 // "type" is "mun" or "dam", and it is also its name in the URL: ?mun=001 or ?dam=dam_01.
 // "feature" is its shape in GeoJSON and "series" its yearly figures in indicators.json.
+// The rainfall of a dam is the one of its municipality.
 import dataNotes from "./dataNotes.json";
 
 /** Builds the list of places from the data files. */
@@ -23,7 +24,10 @@ export function listPlaces(municipalities, dams, indicators) {
     name: feature.properties.name ?? feature.properties.id,
     municipality: munNames[feature.properties.mun_code],
     feature,
-    series: indicators.dams[feature.properties.id],
+    series: {
+      ...indicators.dams[feature.properties.id],
+      rain_mm: indicators.municipalities[feature.properties.mun_code].rain_mm,
+    },
   }));
   return [...munPlaces, ...damPlaces];
 }
@@ -54,4 +58,16 @@ export function waterWarning(place, year) {
     (item) => item.year === year && (item.place === null || item.place === place?.name),
   );
   return note ? note.reason : null;
+}
+
+/** Unreliable years of a place, grouped by reason: [{ reason, years }]. */
+export function waterNotes(place, years) {
+  const notes = [];
+  for (const year of years) {
+    const reason = waterWarning(place, year);
+    const note = notes.find((item) => item.reason === reason);
+    if (note) note.years.push(year);
+    else if (reason) notes.push({ reason, years: [year] });
+  }
+  return notes;
 }

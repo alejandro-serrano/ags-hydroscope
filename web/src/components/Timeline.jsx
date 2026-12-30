@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useHectares, useT } from "../i18n/language.jsx";
+import { useAmount, useT } from "../i18n/language.jsx";
 import Icon from "./Icon.jsx";
 
 const SECONDS_PER_YEAR = 1.1;
@@ -12,7 +12,7 @@ const MAX_BAR_HEIGHT = 32; // pixels
  */
 export default function Timeline({ items, year, placeName, onChange }) {
   const t = useT();
-  const formatHectares = useHectares();
+  const formatAmount = useAmount();
   const [isPlaying, setIsPlaying] = useState(false);
 
   const position = items.findIndex((item) => item.year === year);
@@ -61,7 +61,7 @@ export default function Timeline({ items, year, placeName, onChange }) {
       <p className="flex justify-between gap-3">
         <span className="text-muted">{t("timeline.water", { place: placeName })}</span>
         <strong className="font-semibold whitespace-nowrap">
-          {year}: {formatHectares(current.water)}
+          {year}: {formatAmount(current.water, "ha")}
         </strong>
       </p>
       {current.warning && (
@@ -98,9 +98,9 @@ export default function Timeline({ items, year, placeName, onChange }) {
 /** Button of one year. The bar is dashed when the figure is not reliable. */
 function YearButton({ item, isCurrent, barHeight, onClick }) {
   const t = useT();
-  const formatHectares = useHectares();
+  const formatAmount = useAmount();
   const textKey = item.warning ? "timeline.unreliable" : "timeline.year";
-  const label = t(textKey, { year: item.year, water: formatHectares(item.water) });
+  const label = t(textKey, { year: item.year, water: formatAmount(item.water, "ha") });
 
   let barColor = isCurrent ? "bg-accent" : "bg-water-soft";
   if (item.warning) barColor = "border-[1.5px] border-dashed border-accent";

@@ -40,6 +40,11 @@ export default function Site({ data, url, updateUrl, lang }) {
     updateUrl({ view, ...NO_PLACE });
   }
 
+  /** Shows another year. It replaces the URL, so that "back" does not go through every year. */
+  function changeYear(nextYear) {
+    updateUrl({ year: nextYear }, { replace: true });
+  }
+
   return (
     <div className="flex h-dvh overflow-hidden max-sm:flex-col-reverse">
       <NavRail
@@ -57,10 +62,28 @@ export default function Site({ data, url, updateUrl, lang }) {
           </div>
           <SidePanel open={panelOpen} onToggle={() => setPanelOpen(!panelOpen)}>
             {view === "home" && (
-              <HomePanel places={places} years={years} onExplore={() => navigate("map")} />
+              <HomePanel
+                data={data}
+                year={year}
+                onExplore={() => navigate("map")}
+                onChangeYear={changeYear}
+              />
             )}
-            {view === "map" && !place && <PlaceListPanel places={places} onPick={openPlace} />}
-            {view === "map" && place && <PlacePanel key={place.id} place={place} />}
+            {view === "map" && !place && (
+              <PlaceListPanel places={places} years={years} year={year} onPick={openPlace} />
+            )}
+            {view === "map" && place && (
+              <PlacePanel
+                key={place.id}
+                data={data}
+                place={place}
+                year={year}
+                onPick={openPlace}
+                onCompare={() => navigate("compare")}
+                onClose={closePlace}
+                onChangeYear={changeYear}
+              />
+            )}
             {view === "compare" && <ComparePanel place={place} />}
           </SidePanel>
           <MapArea
@@ -69,7 +92,7 @@ export default function Site({ data, url, updateUrl, lang }) {
             place={place}
             isPanelOpen={panelOpen}
             onPickPlace={openPlace}
-            onChangeYear={(nextYear) => updateUrl({ year: nextYear }, { replace: true })}
+            onChangeYear={changeYear}
           />
         </div>
       )}

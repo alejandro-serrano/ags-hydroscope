@@ -9,9 +9,11 @@
   --font-sans: Barlow, Arial, sans-serif;
   --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
 
-  /* Sizes that Tailwind does not have: large titles, list items, notes and credits. */
+  /* Sizes that Tailwind does not have: large titles and figures, list items, notes and credits. */
   --text-display: 42px;
   --text-display--line-height: 1;
+  --text-figure: 34px;
+  --text-figure--line-height: 1.1;
   --text-item: 15px;
   --text-note: 13px;
   --text-credits: 11px;
@@ -28,6 +30,12 @@
   --color-water: #419bdf;
   --color-water-soft: #b3d6f0;
   --color-warning: #a8721a;
+
+  /* Lines and bars of the charts. Water uses --color-water. */
+  --color-rain: #56656e;
+  --color-built: #c4281b;
+  --color-industry: #a855ad;
+  --color-crops: #e49635;
 
   --shadow-panel: 0 0 14px rgb(22 35 43 / 0.22);
   --shadow-float: 0 1px 6px rgb(22 35 43 / 0.38);
@@ -49,6 +57,10 @@
 
   h1 {
     @apply text-2xl leading-tight font-semibold;
+  }
+
+  h2 {
+    @apply text-item leading-snug font-semibold;
   }
 
   button {
